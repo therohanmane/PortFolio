@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rohan Mane - Security Engineer & Full Stack Developer | Elite Portfolio">
+    <title>Rohan Mane | Security & Intelligence</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Roboto+Mono:wght@300;400;500;700&family=Rajdhani:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function () {
+            // NOTE: You must replace 'YOUR_PUBLIC_KEY' with your actual EmailJS Public Key
+            // Get it from: https://dashboard.emailjs.com/admin/account
+            emailjs.init("uJIQg66Br8uu1eDlP");
+        })();
+    </script>
+</head>
+
+<body>
+    <!-- Terminal Boot Sequence -->
+    <div id="terminal-loader">
+        <div class="terminal-content">
+            <div id="boot-text"></div>
+        </div>
+    </div>
+
+    <!-- Background Animation Canvas -->
+    <canvas id="matrix-bg"></canvas>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar hidden">
+        <div class="logo">
+            <span class="bracket">[</span> ROOT<span class="blink">_</span>ACCESS <span class="bracket">]</span>
+        </div>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" class="nav-link">./Home</a></li>
+            <li><a href="#about" class="nav-link">./Intel</a></li>
+            <li><a href="#expertise" class="nav-link">./Ops</a></li>
+            <li><a href="#projects" class="nav-link">./Payloads</a></li>
+            <li><a href="#contact" class="nav-link">./Comms</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero hidden">
+        <div class="hero-content">
+            <div class="profile-frame">
+                <div class="profile-img-container" id="profile-container">
+                    <i class="fas fa-user-secret" id="profile-icon"></i>
+                    <img src="profile.jpg" alt="Rohan Mane" id="profile-image" class="hidden-img">
+                </div>
+                <div class="scan-line"></div>
+            </div>
+
+            <h1 class="glitch" data-text="Rohan Mane">Rohan Mane</h1>
+
+            <div class="typing-container">
+                <span class="prompt">$ role --check </span>
+                <span class="typing-text"></span><span class="cursor">_</span>
+            </div>
+
+            <p class="tagline elite-text">
+                Bridging Development and Security to Engineer Resilient Digital Infrastructure.
+            </p>
+
+            <div class="status-panel glass-card-sm">
+                <div class="status-item">
+                    <span class="label">STATUS:</span> <span class="value active">ACTIVE</span>
+                </div>
+                <div class="status-item">
+                    <span class="label">FOCUS:</span> <span class="value">SEC_ENG + DEV</span>
+                </div>
+                <div class="status-item">
+                    <span class="label">LOC:</span> <span class="value">IND_PNQ</span>
+                </div>
+            </div>
+
+            <div class="cta-buttons">
+                <a href="#projects" class="btn btn-primary">Initialize_Projects</a>
+                <a href="#" class="btn btn-secondary">Download_Log <i class="fas fa-file-download"></i></a>
+            </div>
+
+            <div class="social-icons">
+                <a href="https://github.com/therohanmane" target="_blank" title="GitHub"><i
+                        class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/rohan-mane-5bb217289/" target="_blank" title="LinkedIn"><i
+                        class="fab fa-linkedin"></i></a>
+                <a href="mailto:rohanmane0823@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://wa.me/917841910823" target="_blank" title="WhatsApp"><i
+                        class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding hidden">
+        <h2 class="section-title">01. <span class="highlight">Intelligence</span> Brief</h2>
+        <div class="container">
+            <div class="glass-card about-card elite-border">
+                <div class="card-header">
+                    <div class="circle red"></div>
+                    <div class="circle yellow"></div>
+                    <div class="circle green"></div>
+                    <span class="filename">bio_data.txt</span>
+                </div>
+                <div class="about-content">
+                    <p class="console-text">
+                        > I am a cybersecurity and networking enthusiast with a strong foundation in MERN full-stack
+                        development and cloud computing. My work focuses on understanding systems from both offensive
+                        and defensive perspectives — building scalable applications while identifying potential
+                        vulnerabilities.
+                    </p>
+                    <p class="console-text">
+                        > With hands-on experience in networking fundamentals, Linux environments, and modern web
+                        technologies, I continuously explore real-world attack vectors, security practices, and
+                        resilient architecture design. I regularly work with tools and environments such as Kali Linux
+                        to deepen my understanding of ethical hacking and vulnerability research.
+                    </p>
+                    <p class="console-text">
+                        > My goal is to bridge the gap between software development and cybersecurity, ensuring that
+                        applications are not only functional but secure, reliable, and production-ready.
+                    </p>
+                    <div class="motto-block">
+                        <i class="fas fa-quote-left"></i>
+                        <span>Security is not a feature. It is a foundation.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section id="expertise" class="expertise section-padding hidden">
+        <h2 class="section-title">02. <span class="highlight">Operational</span> Capabilities</h2>
+        <div class="container grid-container">
+            <!-- Networking -->
+            <div class="glass-card skill-card elite-border">
+                <div class="card-icon"><i class="fas fa-network-wired"></i></div>
+                <h3>Network Eng. Foundations</h3>
+                <p class="skill-desc">Understanding how data moves, fails, and can be defended.</p>
+                <div class="tech-tags">
+                    <span>TCP/IP</span><span>OSI</span><span>Routing</span><span>Wireshark</span>
+                </div>
+            </div>
+
+            <!-- Cybersecurity -->
+            <div class="glass-card skill-card elite-border">
+                <div class="card-icon"><i class="fas fa-shield-virus"></i></div>
+                <h3>Cybersecurity & Ethical Hacking</h3>
+                <p class="skill-desc">Offensive awareness + defensive mindset.</p>
+                <div class="tech-tags">
+                    <span>PenTesting</span><span>OSINT</span><span>Vuln_Assessment</span><span>OWASP</span>
+                </div>
+            </div>
+
+            <!-- Full Stack -->
+            <div class="glass-card skill-card elite-border">
+                <div class="card-icon"><i class="fas fa-code-branch"></i></div>
+                <h3>Full Stack Engineering (MERN)</h3>
+                <p class="skill-desc">Building scalable web applications end-to-end.</p>
+                <div class="tech-tags">
+                    <span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span>
+                </div>
+            </div>
+
+            <!-- Linux -->
+            <div class="glass-card skill-card elite-border">
+                <div class="card-icon"><i class="fab fa-linux"></i></div>
+                <h3>Linux & Security Env</h3>
+                <p class="skill-desc">Comfortable working in terminal-driven systems.</p>
+                <div class="tech-tags">
+                    <span>Kali</span><span>Bash</span><span>SystemAdmin</span><span>Shell</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section-padding hidden">
+        <h2 class="section-title">03. Selected <span class="highlight">Payloads</span></h2>
+        <p class="section-subtitle">Designed with performance, scalability, and security considerations.</p>
+        <div class="container grid-container">
+
+            <!-- Project 1: Nacna v1 -->
+            <div class="glass-card project-card elite-border">
+                <div class="project-header">
+                    <span class="folder-icon"><i class="fab fa-discord"></i></span>
+                    <div class="project-links">
+                        <a href="https://discord.com/oauth2/authorize?client_id=1472396486401724446&permissions=8&scope=bot%20applications.commands"
+                            target="_blank" class="icon-link" title="Invite Bot"><i
+                                class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Nacna v1</h3>
+                    <p class="project-desc">Advanced Discord automation bot featuring robust moderation tools, utility
+                        commands, and seamless server management integrations.</p>
+                    <div class="tech-stack">
+                        <span>Node.js</span><span>Discord.js</span><span>Automation</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2: TrustGate -->
+            <div class="glass-card project-card elite-border">
+                <div class="project-header">
+                    <span class="folder-icon"><i class="fas fa-fingerprint"></i></span>
+                    <div class="project-links">
+                        <a href="https://github.com/therohanmane/TrustGate" target="_blank" class="icon-link"><i
+                                class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>TrustGate</h3>
+                    <p class="project-desc">Controlled Digital Asset Release System designed for secure data handling,
+                        ensuring assets are accessed only by authorized entities.</p>
+                    <div class="tech-stack">
+                        <span>Security</span><span>Access Control</span><span>Encryption</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3: DocNow -->
+            <div class="glass-card project-card elite-border">
+                <div class="project-header">
+                    <span class="folder-icon"><i class="fas fa-stethoscope"></i></span>
+                    <div class="project-links">
+                        <a href="https://github.com/therohanmane/DocNow" target="_blank" class="icon-link"><i
+                                class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>DocNow</h3>
+                    <p class="project-desc">A comprehensive Digital Appointment System streamlining healthcare
+                        scheduling for doctors and patients.</p>
+                    <div class="tech-stack">
+                        <span>Full Stack</span><span>Healthcare</span><span>Scheduling</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4: Nacna Browser -->
+            <div class="glass-card project-card elite-border">
+                <div class="project-header">
+                    <span class="folder-icon"><i class="fab fa-chrome"></i></span>
+                    <div class="project-links">
+                        <a href="https://github.com/therohanmane/Nacna-Browser" target="_blank" class="icon-link"><i
+                                class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Nacna Browser</h3>
+                    <p class="project-desc">A lightweight, privacy-focused web browser built to provide an ads-free and
+                        secure surfing experience.</p>
+                    <div class="tech-stack">
+                        <span>Privacy</span><span>Web Engine</span><span>Ad-Block</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ongoing Projects Indicator -->
+            <div class="glass-card project-card elite-border locked-card">
+                <div class="project-header">
+                    <span class="folder-icon"><i class="fas fa-lock"></i></span>
+                </div>
+                <div class="project-info">
+                    <h3>[CLASSIFIED]</h3>
+                    <p class="project-desc">New operational tools and payloads are currently under development. Stay
+                        tuned for deployment.</p>
+                    <div class="tech-stack">
+                        <span>In_Development</span><span>Coming_Soon</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Research & Achievements -->
+    <section id="research" class="research section-padding hidden">
+        <h2 class="section-title">04. Security <span class="highlight">Journey</span></h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content glass-card elite-border">
+                    <span class="date">CURRENT_CYCLE</span>
+                    <h3>[ DATA_UPLINK_PENDING ]</h3>
+                    <p style="font-family: var(--font-mono); color: var(--text-muted);">
+                        <span class="blink">></span> Establishing secure connection...<br>
+                        <span class="blink">></span> Retrieving operational history...<br>
+                        <span class="blink">></span> Status: <strong>PROCESS_ONGOING</strong>. Details will be updated
+                        upon decryption.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding hidden">
+        <h2 class="section-title">05. Establish <span class="highlight">Comms</span></h2>
+        <div class="container">
+            <div class="glass-card contact-container elite-border">
+                <p class="contact-intro">
+                    Open to internships, research collaborations, freelance projects, and entry-level opportunities in
+                    cybersecurity, networking, cloud, or full-stack development.
+                </p>
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">ID_Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Enter Identifier...">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Uplink_Email</label>
+                        <input type="email" id="email" name="email" required placeholder="Enter Frequency...">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Transmission</label>
+                        <textarea id="message" name="message" rows="5" required
+                            placeholder="Encrypting message..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Execute_Send <i
+                            class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer hidden">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-socials">
+                    <a href="https://github.com/therohanmane" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/rohan-mane-5bb217289/" target="_blank"><i
+                            class="fab fa-linkedin"></i></a>
+                    <a href="mailto:rohanmane0823@gmail.com"><i class="fas fa-envelope"></i></a>
+                    <a href="https://wa.me/917841910823" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                </div>
+                <p class="footer-motto"></p>
+                <p class="copyright">&copy; 2026 Rohan Mane. System Secure.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#home" class="back-to-top" id="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
